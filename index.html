@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshmi Sesha Sai | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="/styles.css">
+
+    <!-- Font Awesome for Icons (using CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Lakshmi <span>Sesha Sai</span></a>
+                
+                <!-- Mobile Menu Toggle (Checkbox Hack for CSS-only toggle could go here, but sticking to stacked for simplicity as per CSS-only request) -->
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="menu-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Design Engineer & Developer</span>
+                <h1>Hi, I’m <br> Lakshmi Sesha Sai</h1>
+                <p class="hero-description">
+                    I build accessible, pixel-perfect, and performant web experiences. 
+                    Passionate about blending clean code with thoughtful design to create impactful digital products.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Contact Me</a>
+                    <a href="#skills" class="btn btn-outline">View Skills</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Tech Stack</h2>
+                <p>Tools and technologies I use to bring ideas to life.</p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill 1 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Semantic markup and modern responsive layouts.</p>
+                </div>
+
+                <!-- Skill 2 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript (ES6+)</h3>
+                    <p>Dynamic interactivity and modern DOM manipulation.</p>
+                </div>
+
+                <!-- Skill 3 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React.js</h3>
+                    <p>Building component-based scalable user interfaces.</p>
+                </div>
+
+                <!-- Skill 4 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating intuitive and aesthetically pleasing designs.</p>
+                </div>
+
+                <!-- Skill 5 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Ensuring perfect display on any device size.</p>
+                </div>
+
+                <!-- Skill 6 -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git & Version Control</h3>
+                    <p>Managing code efficiently and collaborating.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Brief) -->
+    <section id="about" style="padding: 6rem 0; background-color: #faf9f6;">
+        <div class="container" style="display: flex; align-items: center; gap: 4rem; flex-wrap: wrap;">
+            <div style="flex: 1; min-width: 300px;">
+                <div style="width: 100%; height: 400px; background: url('/hero-bg.png') center/cover no-repeat; border-radius: 24px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);"></div>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <span class="hero-subtitle">About Me</span>
+                <h2 style="font-family: var(--font-heading); font-size: 2.5rem; margin-bottom: 1.5rem;">Crafting Digital Experiences with Passion</h2>
+                <p style="margin-bottom: 1.5rem; color: #555;">
+                    I started my journey in web development with a curiosity for how things work on the internet. 
+                    Today, I focus on building inclusive products that solve real-world problems.
+                </p>
+                <p style="margin-bottom: 2rem; color: #555;">
+                    When I'm not coding, you can find me exploring new design trends, contributing to open source, or enjoying a good cup of coffee.
+                </p>
+                <a href="#contact" style="color: var(--color-primary); font-weight: 600; display: inline-flex; align-items: center; gap: 0.5rem;">
+                    Learn More <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? Let's build something amazing together.</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:hello@example.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            
+            <p class="copyright">
+                &copy; 2025 Lakshmi Sesha Sai. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
